@@ -1,8 +1,9 @@
 # Minecraft Mods
 
-Übersicht der verwendeten Minecraft-Modpack-Dateien.
+Übersicht der Minecraft-Modpack-Dateien für Fabric.
 
-- [Mods](MODS.md)
+- [Mods – bisherige Grundliste](MODS.md)
+- [Viele weitere Mods – Performance, PvP, QoL, Litematica usw.](EXTRA-MODS.md)
 - [Resourcepacks](RESOURCEPACKS.md)
 - [Shader](SHADERS.md)
 - [Loader](LOADERS.md)
@@ -14,4 +15,4 @@
 | Shader | Modrinth |
 | Loader | Modrinth |
 
-> Plattformangaben zeigen die vorgesehene Download-Plattform. Die Kompatibilität einzelner Dateien mit Minecraft 26.2 muss vor der Installation auf der jeweiligen Projektseite geprüft werden.
+> Wichtig: In EXTRA-MODS.md sind Mods mit ausdrücklich bestätigter 26.2-Unterstützung markiert. Bei allen anderen vor der Installation die passende Minecraft-26.2-Fabric-Datei prüfen. Nicht jede Mod ist mit jeder anderen Mod kompatibel.
